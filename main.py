@@ -282,7 +282,7 @@ async def unknown_handler(m: Message):
     await m.answer(
         "❓ <b>Tushunarsiz buyruq</b>\n\n"
         "Menga faqat ovozli xabar yoki audio fayl yuboring.\n"
-        "Yoki /help ni bosing.",
+        "Yoki /help ni bosing yoki @LOGO_55 ga murojat qiling.",
         parse_mode="HTML"
     )
 
